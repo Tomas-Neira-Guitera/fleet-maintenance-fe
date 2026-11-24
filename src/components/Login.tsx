@@ -45,7 +45,7 @@ export function Login({ onLogin }: LoginProps) {
   return (
     <div className="screen login-screen">
       <header className="screen__header">
-        <h1 className="screen__title">FleetGuard</h1>
+        <h1 className="screen__title">Fleet Maintenance</h1>
         <p className="screen__subtitle">Iniciá sesión para continuar</p>
       </header>
 

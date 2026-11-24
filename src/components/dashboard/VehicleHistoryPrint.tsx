@@ -86,7 +86,7 @@ export function VehicleHistoryPrint({ report }: { report: VehicleHistoryReport }
   return createPortal(
     <article className="history-print">
       <header className="history-print__header">
-        <p className="history-print__brand">FleetGuard · Historial del vehículo</p>
+        <p className="history-print__brand">Fleet Maintenance · Historial del vehículo</p>
         <h1>
           {vehicle.plate} · {vehicle.brand} {vehicle.model}
         </h1>
