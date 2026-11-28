@@ -1,6 +1,6 @@
 # fleet-maintenance-fe
 
-Frontend del proyecto **FleetGuard** — mantenimiento preventivo e inspecciones de flota.
+Frontend del proyecto **Fleet Maintenance** — mantenimiento preventivo e inspecciones de flota.
 
 ## Stack
 

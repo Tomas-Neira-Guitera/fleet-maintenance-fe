@@ -1,4 +1,4 @@
-// Service worker de FleetGuard (CAM-119): recibe las push del backend y las muestra como
+// Service worker de Fleet Maintenance (CAM-119): recibe las push del backend y las muestra como
 // notificación del sistema, aunque la app esté cerrada. No cachea nada: no es una app offline.
 // Va en public/ y no en src/ porque el navegador lo pide por su URL (/sw.js), sin pasar por Vite.
 
@@ -15,7 +15,7 @@ self.addEventListener('push', (event) => {
     // Un mensaje que no es JSON se muestra igual, como texto.
     data = { body: event.data ? event.data.text() : '' };
   }
-  const title = data.title || 'FleetMaintenance';
+  const title = data.title || 'Fleet Maintenance';
   event.waitUntil(
     self.registration.showNotification(title, {
       body: data.body || '',
@@ -26,7 +26,7 @@ self.addEventListener('push', (event) => {
   );
 });
 
-// Tocar la notificación trae al frente una pestaña de FleetGuard que ya esté abierta y la lleva a la
+// Tocar la notificación trae al frente una pestaña de Fleet Maintenance que ya esté abierta y la lleva a la
 // pantalla del aviso; si no hay ninguna, o no se puede navegar en ella, abre una nueva. Primero el
 // foco: algunos navegadores solo dejan enfocar justo después del toque.
 self.addEventListener('notificationclick', (event) => {

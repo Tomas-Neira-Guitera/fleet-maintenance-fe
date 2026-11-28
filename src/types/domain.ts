@@ -328,7 +328,7 @@ export interface LoginResult {
 
 // --- Estado de flota / mantenimiento preventivo (CAM-40) ---
 // Ver claude/CAM-40-modelo-mantenimiento-preventivo.md y
-// claude/CAM-40-maintenance-api-contract.md en el proyecto de FleetGuard.
+// claude/CAM-40-maintenance-api-contract.md en el proyecto de Fleet Maintenance.
 
 export type MaintenanceRowStatus = 'al_dia' | 'por_vencer' | 'vencido';
 
@@ -423,7 +423,7 @@ export interface CompletionResult {
 }
 
 // --- Programación de mantenimientos y arreglos (CAM-42, CAM-50, CAM-51) ---
-// Ver claude/CAM-42-programacion-mantenimientos.md en el proyecto de FleetGuard.
+// Ver claude/CAM-42-programacion-mantenimientos.md en el proyecto de Fleet Maintenance.
 
 export type ScheduleSourceType = 'assignment' | 'defect' | 'manual';
 export type ScheduleStatus = 'scheduled' | 'done' | 'cancelled';
@@ -446,7 +446,7 @@ export interface ScheduledMaintenance {
 }
 
 // --- Órdenes de trabajo (CAM-14/CAM-15/CAM-62/CAM-63) ---
-// Ver claude/CAM-14-ordenes-de-trabajo.md en el proyecto de FleetGuard.
+// Ver claude/CAM-14-ordenes-de-trabajo.md en el proyecto de Fleet Maintenance.
 
 export type WorkOrderSourceType = 'scheduled_maintenance' | 'defect' | 'manual';
 export type WorkOrderExecutionType = 'interno' | 'externo';

@@ -86,7 +86,7 @@ export function AdminShell({
 
       <nav className={`admin-shell__drawer${drawerOpen ? ' admin-shell__drawer--open' : ''}`} aria-label="Navegación de administración">
         <div className="admin-shell__drawer-header">
-          <h2 className="admin-shell__drawer-title">FleetGuard</h2>
+          <h2 className="admin-shell__drawer-title">Fleet Maintenance</h2>
           <button
             type="button"
             className="admin-shell__drawer-close"

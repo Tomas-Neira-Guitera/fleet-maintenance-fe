@@ -7,7 +7,7 @@ type PushStatus = 'checking' | 'unavailable' | 'off' | 'on' | 'denied';
 
 /**
  * Pie del panel de avisos (CAM-119): activar o desactivar las push en este navegador, para que los
- * avisos lleguen aunque FleetGuard esté cerrado. No se muestra si el navegador no las soporta (o si
+ * avisos lleguen aunque Fleet Maintenance esté cerrado. No se muestra si el navegador no las soporta (o si
  * la página no está en HTTPS ni en localhost), ni si el servidor no las tiene configuradas.
  */
 export function PushToggle() {
@@ -102,7 +102,7 @@ function PushToggleSupported() {
     <div className="push-toggle">
       {status === 'off' && (
         <>
-          <p className="push-toggle__text">Recibí estos avisos aunque FleetMaintenance esté cerrado.</p>
+          <p className="push-toggle__text">Recibí estos avisos aunque Fleet Maintenance esté cerrado.</p>
           <button type="button" className="push-toggle__button" onClick={() => void handleEnable()} disabled={busy}>
             Activar en este dispositivo
           </button>
@@ -134,7 +134,7 @@ function PushToggleSupported() {
       )}
       {status === 'denied' && (
         <p className="push-toggle__text">
-          Bloqueaste las notificaciones de FleetMaintenance en este navegador. Para recibirlas, habilitalas desde el
+          Bloqueaste las notificaciones de Fleet Maintenance en este navegador. Para recibirlas, habilitalas desde el
           candado de la barra de direcciones.
         </p>
       )}
